@@ -1,0 +1,8 @@
+streamlit
+pandas
+requests
+pyshark
+python-dateutil
+numpy
+lxml
+beautifulsoup4
